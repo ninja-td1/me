@@ -17,4 +17,4 @@ Master 2 Finance & Data Science student at Université Hassan II, Morocco.
 🎧 [Spotify Music Recommender](https://github.com/ninja-td1/spotify-music-recommender): 5 approaches compared on 89,740 tracks.
 
 ## Contact
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn] (https://www.linkedin.com/in/zakaria-benaicha/))
