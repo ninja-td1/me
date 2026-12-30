@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Zakaria Benaicha, Finance and Data Science" width="100%">
+  <img src="banner.png" alt="Zakaria Benaicha, Finance and Data Science" width="100%">
 </p>
 
 ## 👋 About me
